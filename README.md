@@ -11,6 +11,14 @@ A desktop GUI utility built with **PySide6** and **esptool** for flashing ESP32-
 - **Post-Flash Boot Verification:** Monitors serial telemetry after hardware reset to detect boot loops, invalid headers, or panic resets, and logs each session to `flash_audit_log.csv`.
 - **Built-in Serial Monitor:** Includes DTR/RTS board reset, configurable baud rates (`9600` to `921600`), timestamps, and serial command transmission.
 
+
+# LaunchPad — ESP32 Firmware Flasher & Serial Console
+
+A desktop GUI utility built with **PySide6** and **esptool** for flashing ESP32-series microcontrollers (`ESP32`, `ESP32-S2`, `ESP32-S3`, `ESP32-C2`, `ESP32-C3`, `ESP32-C6`, `ESP32-H2`), verifying firmware integrity, and monitoring UART output.
+
+![LaunchPad Interface](screenshot.png)
+
+
 ## Setup & Run from Source
 
 ```bash
