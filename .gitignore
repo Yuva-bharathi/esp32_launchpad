@@ -1,0 +1,12 @@
+﻿venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
+loader_config.json
+firmware_cache/
+flash_audit_log.csv
+production_log.csv
+*.log
